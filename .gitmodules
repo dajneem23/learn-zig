@@ -1,0 +1,3 @@
+[submodule "codecrafters-shell-zig"]
+	path = codecrafters-shell-zig
+	url = git@github.com:dajneem23/codecrafters-shell-zig.git
